@@ -1,0 +1,127 @@
+body {
+    background-color: beige;
+}
+
+#topbar {
+    background-color: #106eea;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.color_blanco {
+    color: white;
+}
+
+#topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.margen_izquierdo {
+    margin-left: 10px;
+}
+
+/* #topbar i{
+  color: white;
+  margin-left: 10px;
+} */
+
+.social-links {
+    color: white;
+
+}
+
+.social-links i {
+    margin-left: 10px;
+}
+
+.texto_mediano {
+    font-size: 30px !important;
+}
+
+.negrita {
+    font-weight: bold;
+}
+
+#menu {
+
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.azulito {
+    color: #106eea;
+}
+
+#hero {
+    background: url('../img/hero-bg.jpg');
+    background-size: cover;
+    position: center;
+    /* padding-top: 300px;
+    padding-bottom: 300px;    */
+    height: 700px;
+}
+
+.sombra {
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.margen_interno_columna {
+
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.icono_grande {
+    font-size: 50px;
+}
+
+.margen_externo_columna {
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#about {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #f5f9ff;
+}
+
+.botoncito {
+    color: #106eea;
+    padding: 10px 20px;
+    background-color: #c3d4eb;
+    border-radius: 10px;
+
+
+}
+
+footer {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.margen_adento_arriba_abajo{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
